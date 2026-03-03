@@ -1,0 +1,7 @@
+com.example.makemerich.app-pngs-0 C:\Users\Sivert\source\repos\makemerich\app\build\generated\res\pngs\debug
+com.example.makemerich.app-updated_navigation_xml-1 C:\Users\Sivert\source\repos\makemerich\app\build\generated\updated_navigation_xml\debug
+com.example.makemerich.app-packageDebugResources-2 C:\Users\Sivert\source\repos\makemerich\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.makemerich.app-packageDebugResources-3 C:\Users\Sivert\source\repos\makemerich\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.makemerich.app-debug-4 C:\Users\Sivert\source\repos\makemerich\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.makemerich.app-debug-5 C:\Users\Sivert\source\repos\makemerich\app\src\debug\res
+com.example.makemerich.app-main-6 C:\Users\Sivert\source\repos\makemerich\app\src\main\res
